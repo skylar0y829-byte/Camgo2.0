@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 660 420" role="img" aria-label="Mini Ring Light">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6e6a8"/>
+      <stop offset="100%" stop-color="#fff6ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="660" height="420" rx="42" fill="url(#bg)"/>
+  <circle cx="552" cy="70" r="86" fill="#ffffff" opacity="0.28"/>
+  <circle cx="104" cy="350" r="120" fill="#ffffff" opacity="0.18"/>
+  
+        <rect x="250" y="145" width="150" height="130" rx="24" fill="#fff7d0" stroke="#171412" stroke-width="10"/>
+        <circle cx="286" cy="184" r="12" fill="#8b6c13"/>
+        <circle cx="322" cy="184" r="12" fill="#8b6c13"/>
+        <circle cx="358" cy="184" r="12" fill="#8b6c13"/>
+        <circle cx="286" cy="222" r="12" fill="#8b6c13"/>
+        <circle cx="322" cy="222" r="12" fill="#8b6c13"/>
+        <circle cx="358" cy="222" r="12" fill="#8b6c13"/>
+        <rect x="315" y="275" width="18" height="75" rx="9" fill="#171412"/>
+        
+  <rect x="42" y="42" width="210" height="38" rx="19" fill="#171412" opacity="0.92"/>
+  <text x="64" y="67" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#fbf4e9">CamGo rental image</text>
+  <text x="42" y="385" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#171412">Mini Ring Light</text>
+</svg>
